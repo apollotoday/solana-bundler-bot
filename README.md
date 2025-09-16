@@ -1,4 +1,4 @@
-# 🔄 Solana PumpSwap Raydium Meteora Volume Bot
+# 🔄 Solana PumpSwap Raydium Meteora Volume Bundler Bot
 
 A high-performance Solana trading Bot that interacts with Solana DEX platforms the PumpSwap and Raydium CLMM & CPMM platform for volume boost. This bot is designed to automate the distribution of SOL to multiple wallets and execute endless buy and sell swap transactions on the Pump.fun AMM swap & Raydium platform and withdraw remain fees and close token accounts simultaneously 
 
@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/66bb9934-1b4a-4ded-9aa6-f4a8beb06986
 ### 1. Clone the Repo
 
 ```bash
-git clone https://github.com/m4rcu5o/Burn-ATA-Solana.git
+git clone https://github.com/apollotoday/Burn-ATA-Solana.git
 cd Burn-ATA-Solana
 ```
 ### 2. Clone the Repo
@@ -75,6 +75,6 @@ yarn dev
 
 ## 🎫 Contact
 
-[Telegram](https://t.me/idioRusty)
+[Telegram](https://t.me/web3_maxim)
 
 ### Please don't forget give ✨Star✨ and 🎞Fork🎞. 😊
